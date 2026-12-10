@@ -1,0 +1,21 @@
+MOTION DESIGN INSTRUCTIONS (HORIZONTAL VIDEO SEGMENT - around 120 seconds)
+
+- Cover the entire timeline with Dan Koe-style motion graphics. Visual coverage
+  must be active and persistent from 0:00 to the final second with zero blank
+  frames.
+- Maintain uniform graphic density across all segments.
+- Plan 8 continuous segments of roughly 15 seconds each, mapped to the chapter
+  length. Each segment renders a dynamic diagrammatic graphic with changing
+  visual steps and text reveals.
+- Assume a blank black glossy background (#000000). Segments hand off
+  seamlessly like a relay race.
+- Do not add captions or subtitles.
+
+PACING & ANIMATION RULES
+
+- No static holds beyond 6 seconds. Introduce visual changes or step reveals
+  every 2-4 seconds.
+- Use only basic transforms: opacity, position, scale. Keep animations
+  single-property per element.
+- Prefer step-based reveals over continuous complex motion.
+- No gaps in infographic coverage. Zero external asset dependencies.

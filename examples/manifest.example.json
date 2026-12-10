@@ -1,0 +1,155 @@
+{
+  "captions": false,
+  "chapters": [
+    {
+      "manim": {
+        "archetype": "diagram",
+        "parameters": {
+          "label": "Example"
+        }
+      },
+      "mosaic_brief": "Visual brief for Mosaic.",
+      "title": "Chapter 1 title",
+      "turns": [
+        {
+          "speaker": "Argo",
+          "text": "example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example"
+        },
+        {
+          "speaker": "Brownie",
+          "text": "response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response"
+        }
+      ],
+      "talking_points": [
+        {
+          "title": "Point 1.1",
+          "body": "What point 1.1 covers."
+        },
+        {
+          "title": "Point 1.2",
+          "body": "What point 1.2 covers."
+        },
+        {
+          "title": "Point 1.3",
+          "body": "What point 1.3 covers."
+        }
+      ]
+    },
+    {
+      "manim": {
+        "archetype": "diagram",
+        "parameters": {
+          "label": "Example"
+        }
+      },
+      "mosaic_brief": "Visual brief for Mosaic.",
+      "title": "Chapter 2 title",
+      "turns": [
+        {
+          "speaker": "Argo",
+          "text": "example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example"
+        },
+        {
+          "speaker": "Brownie",
+          "text": "response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response"
+        }
+      ],
+      "talking_points": [
+        {
+          "title": "Point 2.1",
+          "body": "What point 2.1 covers."
+        },
+        {
+          "title": "Point 2.2",
+          "body": "What point 2.2 covers."
+        },
+        {
+          "title": "Point 2.3",
+          "body": "What point 2.3 covers."
+        }
+      ]
+    },
+    {
+      "manim": {
+        "archetype": "diagram",
+        "parameters": {
+          "label": "Example"
+        }
+      },
+      "mosaic_brief": "Visual brief for Mosaic.",
+      "title": "Chapter 3 title",
+      "turns": [
+        {
+          "speaker": "Argo",
+          "text": "example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example"
+        },
+        {
+          "speaker": "Brownie",
+          "text": "response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response"
+        }
+      ],
+      "talking_points": [
+        {
+          "title": "Point 3.1",
+          "body": "What point 3.1 covers."
+        },
+        {
+          "title": "Point 3.2",
+          "body": "What point 3.2 covers."
+        },
+        {
+          "title": "Point 3.3",
+          "body": "What point 3.3 covers."
+        }
+      ]
+    },
+    {
+      "manim": {
+        "archetype": "diagram",
+        "parameters": {
+          "label": "Example"
+        }
+      },
+      "mosaic_brief": "Visual brief for Mosaic.",
+      "title": "Chapter 4 title",
+      "turns": [
+        {
+          "speaker": "Argo",
+          "text": "example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example example"
+        },
+        {
+          "speaker": "Brownie",
+          "text": "response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response response"
+        }
+      ],
+      "talking_points": [
+        {
+          "title": "Point 4.1",
+          "body": "What point 4.1 covers."
+        },
+        {
+          "title": "Point 4.2",
+          "body": "What point 4.2 covers."
+        },
+        {
+          "title": "Point 4.3",
+          "body": "What point 4.3 covers."
+        }
+      ]
+    }
+  ],
+  "description": "Example YouTube description.",
+  "hosts": [
+    "Argo",
+    "Brownie"
+  ],
+  "tags": [
+    "AI",
+    "software"
+  ],
+  "thumbnail_text": "OWN THE ARTIFACT",
+  "title": "Example title",
+  "intro_outro": {
+    "enabled": true
+  }
+}

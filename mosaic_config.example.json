@@ -1,0 +1,7 @@
+{
+    "agent_id": "YOUR_MOSAIC_AGENT_ID",
+    "asset_input_node_id": "YOUR_MOSAIC_ASSET_INPUT_NODE_ID",
+    "captions_enabled": false,
+    "motion_graphics_node_id": "YOUR_MOSAIC_MOTION_GRAPHICS_NODE_ID",
+    "motion_graphics_params_file": "prompts/mosaic_motion_graphics_params.json"
+}

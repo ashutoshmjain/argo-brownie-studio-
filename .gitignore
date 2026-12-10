@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+settings.json
+mosaic_config.json
+jobs/*
+!jobs/.gitkeep
+outputs/
+*.mp3
+*.mp4
+*.mov
+*.wav
+.DS_Store
+.venv/
+!assets/turn-transition.mp4

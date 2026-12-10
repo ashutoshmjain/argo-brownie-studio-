@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "argo-brownie-studio"
+version = "0.1.0"
+description = "Token-minimal Argo/Brownie podcast-to-YouTube pipeline"
+requires-python = ">=3.11"
+dependencies = [
+  "requests",
+  "pillow",
+  "numpy",
+  "pyyaml",
+  "matplotlib",
+  "manim==0.22.0",
+]
+
+[project.scripts]
+argo-brownie-studio = "argo_brownie_studio.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

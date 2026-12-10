@@ -1,0 +1,6 @@
+requests
+pillow
+numpy
+pyyaml
+matplotlib
+manim==0.22.0

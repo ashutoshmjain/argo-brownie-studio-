@@ -1,0 +1,55 @@
+{
+  "captions": false,
+  "closing_pattern": "That is it for this episode of Brownie Studio. Thanks for listening, and we will see you in the next one.",
+  "cover_style": "Dark-on-white ASCII side-pose Argo (golden retriever, left, facing right) and Brownie (pitbull, right, facing left), headphones, no individual microphones, one shared dark center microphone connecting to the host strip; dark terminal-style title on pure white",
+  "host_strip": [
+    "ARGO",
+    "BROWNIE"
+  ],
+  "hosts": [
+    {
+      "name": "Argo",
+      "persona": "Golden retriever host; asks the listener's practical questions and frames each chapter",
+      "voice_description": "Deep, helpful masculine American voice",
+      "voice_id": "avocado_v2:vdc_NOID46"
+    },
+    {
+      "name": "Brownie",
+      "persona": "Pitbull host; explains the mechanism and gives the checklist",
+      "voice_description": "Low-pitched, warm, smooth feminine American voice",
+      "voice_id": "avocado_v2:vdc_6534"
+    }
+  ],
+  "music_sting": {
+    "asset": "assets/sting-instrumental.mp3",
+    "duration_secs": 5.5,
+    "gap_after_speech_secs": 0.25,
+    "generator": "scripts/make_sting.py",
+    "kind": "instrumental",
+    "placement": "trailing sting baked into chapter audio before visuals, never added at merge"
+  },
+  "opening_pattern": "Welcome to Brownie Studio. I am Argo, and today Brownie and I are ...",
+  "rules": [
+    "Reuse these exact voice IDs for every episode; verify the speakers reported by each render and never accept a silent voice substitution",
+    "Reuse the same sting asset; regenerate it only from scripts/make_sting.py",
+    "Keep the ARGO/BROWNIE host strip and no-captions rule on every video",
+    "Talking points left, bright web image per point right; no Mosaic or Manim unless a point truly needs it",
+    "Pure-white panel-less white-board canvas everywhere: dark text/chrome on white, no card fills, borders, or black bars/panels",
+    "Artwork is dark ASCII on white, side-pose Argo and Brownie with one shared dark center microphone",
+    "Minimalism: no 'TALKING POINTS' label on the left panel; chapter title only, intent is implicit",
+    "Minimalism: no 'Web screenshot / image' caption under the right image; point title only, intent is implicit",
+    "Intro/outro only: front-facing colorful Argo/Brownie turn to side profile at start (Argo welcome), fade into the microphone/layout, reverse turn for closing; body and thumbnail artwork remain dark ASCII on white"
+  ],
+  "show": "Brownie Studio",
+  "layout": "Pure-white canvas, panel-less white-board look: talking points left directly on white (dark text, active subtly highlighted, completed checked, no card fill/border); one bright web screenshot/image per talking point right on white with dark title below, changing in sync; host strip white with dark ARGO / dark blinking microphone / BROWNIE, 20px dark-gray chrome, footer BROWNIE STUDIO dark once at 20px, no captions, 1920x1080, panels 740x740",
+  "intro_outro": {
+    "transition": "assets/turn-transition.mp4",
+    "scene": "Front-facing colorful Argo/Brownie gradually turn toward each other into side profile at start while Argo welcomes the audience and announces Brownie, episode title overlaid on the artwork (X/LinkedIn clicks land directly on the presentation); side pose fades into the center microphone / white panel-less talking-points+graphics layout as content starts rolling; closing reverses it (layout fades to side pose, dogs turn back to front-facing) with a sweet 'Thank you' overlay",
+    "intro_hold_secs": 7,
+    "fade_secs": 2.5,
+    "outro_hold_secs": 7,
+    "renderer": "scripts/intro_outro.py (applied in Assemble Master when manifest intro_outro.enabled)",
+    "title_overlay": "episode title, minimal white text on black artwork, fades with intro scene",
+    "outro_text": "Thank you"
+  }
+}
