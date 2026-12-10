@@ -4,6 +4,10 @@ Build a **branded video** with deterministic code. The worked example is
 *Brownie Studio*: a 7–10 minute podcast hosted by Argo (golden retriever) and
 Brownie (pitbull), turned into a horizontal 1920×1080 YouTube video.
 
+This implementation is a fork and local customization of
+[mdIngest](https://github.com/ashutoshmjain/mdIngest). Watch episodes in the
+[Brownie Studio YouTube playlist](https://www.youtube.com/playlist?list=PLV4WvCBlZ32s).
+
 The idea: **AI makes one creative pass; deterministic software does
 everything else.** Muse writes a single structured manifest — episode title,
 chapters, host script turns, talking points — and plain, testable code does
@@ -160,6 +164,6 @@ then install and verify it:
 
 ## Provenance and license
 
-Derived from [mdIngest](https://github.com/ashutoshmjain/mdIngest); see
-`PROVENANCE.md`. Upstream is never auto-pulled or merged — fixes are reviewed
-and cherry-picked. MIT licensed; see `LICENSE`. No warranty.
+See `PROVENANCE.md` for the mdIngest derivation. Upstream is never
+auto-pulled or merged — fixes are reviewed and cherry-picked. MIT licensed;
+see `LICENSE`. No warranty.
