@@ -17,7 +17,20 @@ frames render, so every episode comes out with the same brand, the same
 voices, the same sting, and the same layout — and a re-run is a re-run, not a
 new roll of the dice.
 
+## New tech in 90s style — Brownie Studio v3.1
+
+The current presentation is deliberately a 90s tech video: **Brownie
+Studio v3.1, release date 1997**. A dominant gray beveled OS content window
+on a teal desktop, talking points as a listbox, the right-side image in a
+Paint window, taskbar/status chrome — and the hosts small in a corner
+`hosts.exe` window, not big dog faces. `hosts.exe` carries a red
+**“animation.dll not found”** error, which is why nobody lip-syncs; the
+mouths only jitter blurily, like a flaky 90s application. New tech, old UI.
+See it live: [What Is the Muse Extension for Chrome? (90s UI Edition)](https://youtu.be/fQk4dhfv_hU).
+
 ## What an episode looks like
+
+![Brownie Studio v3 UI](assets/brownie-studio-v3-ui.jpg)
 
 - **Intro:** full-color artwork of the hosts, front-facing, gradually turning
   toward each other into side profile while the first host welcomes the
@@ -25,12 +38,12 @@ new roll of the dice.
   or LinkedIn land directly on the presentation, so the title has to be in
   the video). The side pose then fades into the center microphone as the
   content starts rolling.
-- **Body:** pure-white, panel-less white-board canvas, dark text. Talking
-  points on the left directly on the white (active point highlighted,
-  completed points checked, no card fill or border); one bright web
-  screenshot/image per talking point on the right, changing in sync. Host
-  strip and footer are quiet dark chrome on white. Body artwork is dark
-  **ASCII** side-pose hosts with headphones and one shared center microphone.
+- **Body (v3.1, 90s style):** teal desktop, gray beveled OS window.
+  Talking points as a listbox on the left (active point navy/yellow cursor,
+  completed points checked); one bright web screenshot/image per talking
+  point in a Paint window on the right, changing in sync. Hosts are small in
+  a corner `hosts.exe` window with the red “animation.dll not found” error
+  and flaky blurry mouth jitter. Rendered by `scripts/render_90s.py`.
 - **Outro:** the intro in reverse — content fades back to the side pose, the
   hosts turn back to front-facing, and a sweet **“Thank you”** closes it.
 - **No captions, no Whisper, no word-level timestamps.** Chapter audio is
